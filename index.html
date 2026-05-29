@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Agro Forte & Sustentável</h1>
+        <p>O equilíbrio perfeito entre alta produtividade e preservação ambiental</p>
+    </header>
+
+    <main class="content-container">
+        
+        <section class="tecnologias-secao">
+            <h2>Tecnologias de Manejo Sustentável</h2>
+            <div class="tecnologias-container">
+                <article class="tech-card">
+                    <h3>Agricultura de Precisão</h3>
+                    <p>Uso de sensores, drones e GPS para aplicar insumos no local correto e na quantidade exata, reduzindo o desperdício.</p>
+                </article>
+                
+                <article class="tech-card">
+                    <h3>Manejo Biológico</h3>
+                    <p>Utilização de defensores naturais e bioinsumos para proteger a lavoura, mantendo a saúde do solo e a biodiversidade.</p>
+                </article>
+                
+                <article class="tech-card">
+                    <h3>Integração (ILPF)</h3>
+                    <p>Estratégia que integra lavoura, pecuária e floresta na mesma área, otimizando o espaço e retendo carbono.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="simulador-secao">
+            <h2>Simulador de Pilares do Agro</h2>
+            <p>Selecione um dos objetivos abaixo para entender como equilibramos a produção com o meio ambiente:</p>
+            
+            <div class="botoes-simulador">
+                <button class="btn-agro" onclick="mostrarFoco('produtividade')">Alta Produtividade</button>
+                <button class="btn-agro" onclick="mostrarFoco('ambiente')">Preservação Ambiental</button>
+                <button class="btn-agro" onclick="mostrarFoco('equilibrio')">Equilíbrio Sustentável</button>
+            </div>
+
+            <div id="painel-impacto" class="painel-escondido">
+                <p id="texto-impacto">Clique em um dos botões acima para ver os detalhes do impacto.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Projeto AgroTech Sustentável. Desenvolvido por Isabela Vitória.</p>
+        <p>Dados técnicos e diretrizes baseados em pesquisas públicas da <a href="https://www.embrapa.br/" target="_blank" rel="noopener noreferrer">Embrapa</a>.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

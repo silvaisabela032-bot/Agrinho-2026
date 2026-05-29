@@ -1,0 +1,32 @@
+/**
+ * Altera dinamicamente as informações do painel de impacto 
+ * dependendo da estratégia escolhida pelo usuário.
+ * * @param {string} tipo - O tipo de pilar selecionado (produtividade, ambiente ou equilibrio)
+ */
+function mostrarFoco(tipo) {
+    const painel = document.getElementById('painel-impacto');
+    const texto = document.getElementById('texto-impacto');
+    
+    // Configurações de conteúdo e cor baseadas na escolha
+    if (tipo === 'produtividade') {
+        texto.innerHTML = "<strong>Foco em Alta Produtividade:</strong> Otimização da colheita por hectare através de biotecnologia avançada, fertilização cirúrgica e automação, evitando a necessidade de expandir a área de plantio sobre a vegetação nativa.";
+        painel.style.borderLeftColor = "#f57c00"; // Laranja/Ouro para produção
+        painel.style.backgroundColor = "#fff3e0"; // Fundo levemente quente
+    } 
+    else if (tipo === 'ambiente') {
+        texto.innerHTML = "<strong>Foco em Preservação Ambiental:</strong> Monitoramento ativo de áreas de preservação permanente (APPs), regeneração de matas ciliares, conservação de recursos hídricos e controle biológico sem resíduos.";
+        painel.style.borderLeftColor = "#388e3c"; // Verde vivo para ambiente
+        painel.style.backgroundColor = "#e8f5e9"; // Fundo esverdeado leve
+    } 
+    else if (tipo === 'equilibrio') {
+        texto.innerHTML = "<strong>Equilíbrio Sustentável (ILPF):</strong> Integração Lavoura-Pecuária-Floresta. Diversifica a renda da propriedade, melhora o bem-estar animal sob as sombras das árvores, recupera pastagens degradadas e neutraliza emissões através do sequestro de carbono no solo.";
+        painel.style.borderLeftColor = "#0288d1"; // Azul para equilíbrio/tecnologia
+        painel.style.backgroundColor = "#e1f5fe"; // Fundo azulado leve
+    }
+    
+    // Adiciona uma animação suave de mudança via CSS (opcional)
+    painel.style.transform = "scale(1.01)";
+    setTimeout(() => {
+        painel.style.transform = "scale(1)";
+    }, 100);
+}
